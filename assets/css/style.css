@@ -495,14 +495,12 @@ section {
   transform-box: fill-box;
   transform-origin: center;
 }
-.icon-market { overflow: hidden; }
-.icon-market svg { overflow: visible; }
-.icon-market .cart { transform-origin: bottom; animation: cart 4s ease-out infinite; }
-.icon-market .b1 { animation: box-1 4s infinite; }
-.icon-market .b2 { animation: box-2 4s infinite; }
-@keyframes cart { 0%, 19%, 29%, 39%, 49%, 100% { transform: none; } 22%, 42% { transform: scaleY(0.9); } 26%, 46% { transform: scaleY(1.03); } }
-@keyframes box-1 { 0%, 6% { transform: translateY(-22px); animation-timing-function: ease-in; } 20% { transform: none; animation-timing-function: ease-out; } 25% { transform: translateY(-2.5px); animation-timing-function: ease-in; } 30%, 88% { transform: none; } 95%, 100% { transform: scale(0); } }
-@keyframes box-2 { 0%, 26% { transform: translateY(-22px); animation-timing-function: ease-in; } 40% { transform: none; animation-timing-function: ease-out; } 45% { transform: translateY(-2.5px); animation-timing-function: ease-in; } 50%, 88% { transform: none; } 95%, 100% { transform: scale(0); } }
+.icon-market .awning { transform-origin: top; animation: awning 4.5s infinite; }
+.icon-market .door { transform-origin: left; animation: door 4.5s ease-in-out infinite; }
+.icon-market .light { fill: #ffd166; stroke: none; animation: light 4.5s ease-in-out infinite; }
+@keyframes awning { 0%, 8%, 94%, 100% { transform: scaleY(0.3); } 16% { transform: scaleY(1.15); animation-timing-function: ease-out; } 21%, 84% { transform: none; } }
+@keyframes door { 0%, 24%, 80%, 100% { transform: none; } 34%, 72% { transform: scaleX(0.14); } }
+@keyframes light { 0%, 26%, 78%, 100% { opacity: 0; } 36%, 70% { opacity: 1; } }
 
 .icon-bot .look { animation: look 4s ease-in-out infinite; }
 .icon-bot .lid { animation: lid 4s linear infinite; }
